@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "amount": 100.0,
+        "category": "Grocery",
+        "date": "2025-11-26",
+        "description": "Grocery"
+    },
+    {
+        "id": 2,
+        "amount": 20.0,
+        "category": "Milk",
+        "date": "2025-11-26",
+        "description": "milk"
+    },
+    {
+        "id": 3,
+        "amount": 100.0,
+        "category": "Grocery",
+        "date": "2025-11-26",
+        "description": "Grocery"
+    }
+]
